@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <style>
+         @import url(https://use.fontawesome.com/releases/v6.4.2/css/all.css);
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        body{
+            background: linear-gradient(120deg, white, #d2e6f0, #e9d7f5);
+            animation: gradientShift 10s infinite ease-in-out;
+            color: black;
+            background-size: 400% 400%;
+        }
+            
+            @keyframes gradientShift {
+                 0% { background-position: 0% 50%; }
+                 50% { background-position: 100% 50%; }
+                 100% { background-position: 0% 50%; }
+               }
+     
+        header{
+            background: black;
+            color: white;
+            padding: 20px 40px;
+            text-align: center;
+        }
+        header h1{
+            font-size: 36px;
+        }
+        nav{
+            text-align: center;
+            background: gray;
+            padding: 10px;
+        }
+        nav a{
+            margin: 15px;
+            font-weight: bold;
+        }
+        .section{
+            padding:50px 40px;
+        }
+        .section:hover{
+            background-color: rgb(211, 208, 208);
+            transform: translateY(5px);
+        }
+        .about, .projects, .contact{
+            background: #fff;
+            margin: 20px auto;
+            max-width: 900px;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+        .projects .project-box{
+            background: #fafafa;
+            padding: 20px;
+            margin: 15px 0;
+            border-left: 5px solid ;
+            border-radius: 5px;
+        }
+        .project-box:hover{
+            background-color: rgb(173, 168, 168);
+            transform: translateY(-5px);
+        }
+        footer{
+            background: black;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 40px;
+
+        }
+        footer a{
+           margin: 0 10px;
+           border-radius: 50%;
+           box-sizing: border-box;
+           background:#fff;
+           width: 60px;
+           height: 60px;
+           display: flex;
+           justify-content: center;
+           align-items: center;
+           text-decoration: none;
+           transition: 0.5s;
+           background: rgba(0, 0, 0, 0);
+           color: var(--color);
+           font-size: 2.5em;
+        }
+
+       a:hover{
+           background: var(--color);
+           color: #050801;
+           box-shadow: 0 0 5px var(--color),
+           0 0 25px var(--color),
+           0 0 50px var(--color),
+           0 0 200px var(--color);
+        }
+
+       .codetheworld-io{
+           display: flex;
+           gap: 20px;
+           align-items: center;
+           justify-content: center;
+        }
+    </style> 
+
+</head>
+<body>
+    <header>
+        <h1>My Portfolio</h1>
+        <p>Web Designer | Developer | Creator</p>
+    </header>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+    
+    <section id="about" class="section about">
+        <h2>About Me</h2>
+        <p>My Name is Manali Malvankar, final year BSC Computer Science Student. I'm passionate Web designer skilled in HTML,CSS, Python. I like creating clean and responsive websites. </p>
+    </section>
+
+    <section id="projects" class="section projects">
+        <h2>Projects</h2>
+        <div class="project-box">
+            <h3>Portfolio Website</h3>
+            <p>Clean and Modern personal portfolio website.</p>
+        </div>
+        <div class="project-box">
+            <h3>Agriculture Analysis</h3>
+            <p>Analyzed annual India agriculture Import and Export. </p>
+        </div>
+        <div class="project-box">
+            <h3>Radar System</h3>
+            <p>Build an arduino-based Radar system which detects objects.</p>
+        </div>
+    </section>
+    
+    <section id="contact" class="section contact">
+        <h2>Contact</h2>
+        <p>Email: malvankarmanali6@gmail.com</p>
+        <p>Phone: +91 7038212143</p>
+    </section>
+
+    <footer>
+        <p>© 2025 My Portfolio. All Rights Reserved. </p><br><br>
+
+        <div class="codetheworld-io">
+
+            <a href="https://www.linkedin.com/in/manali-malvankar-03a401294?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" style="--color: #0072b1">
+
+              <i class="fa-brands fa-linkedin-in"></i>
+
+            </a>
+
+            <a href="https://github.com/manali2511" style="--color: #dcdcdc">
+
+              <i class="fa-brands fa-github"></i>
+
+            </a>
+
+        </div>
+    </footer>
+
+</body>
+</html>

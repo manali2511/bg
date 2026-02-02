@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="https://unpkg.com/swiper@8/swiper-bundle.min.css"/>
+<link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+<link rel="stylesheet" href="style2.css">
+<title>Cupcake house</title>
+</head>
+<body>
+<header>
+<div class="logo">
+Cupcake house
+</div>
+<div class="icon-cart">
+<img src="logo.jpg">
+</div>
+</header>
+
+<main>
+<div class="title">
+<h3>Enjoy tasty cupcake</h3>
+</div>
+<section class="tranding">
+<div class="swiper tranding-slider">
+<div class="swiper-wrapper">
+    <div class="swiper-slide tranding-slide">
+<img src="cupcake2.jpg" alt="Tranding">
+</div>
+<div class="swiper-slide tranding-slide">
+<img src="cupcake3.jpg" alt="Tranding">
+</div>
+<div class="swiper-slide tranding-slide">
+<img src="cupcake4.jpg" alt="Tranding">
+</div>
+<div class="swiper-slide tranding-slide">
+<img src="cupcake5.jpg" alt="Tranding">
+</div>
+<div class="swiper-slide tranding-slide">
+<img src="cupcake.jpg" alt="Tranding">
+</div>
+</div>
+<div class="swiper-pagination"></div>
+
+</div>
+</section>
+
+
+
+<div class="networks">
+    <i class='bx bx1-instagram-alt bx-lg'></i>
+    <i class='bx bx1-tiktok bx-lg'></i>
+    <i class='bx bx1-facebook bx-lg'></i>
+    <i class='bx bx1-youtube bx-lg'></i>
+</div>
+</main>
+ 
+<script src="https://unpkg.com/swiper@8/swiper-bundle.min.js"></script>
+<script>
+    var swiper=new Swiper(".tranding-slider",{
+        effect:"coverflow",
+        grabCursor:true,
+        centeredSlides:true,
+        loop:true,
+        slidesPerView:"auto",
+        coverflowEffect:{
+            rotate:10,
+            strecth:0,
+            depth:200,
+            modifier:2.5,
+
+        },
+        pagination:{
+            el:".swiper-pagination",
+            clickable:true,
+
+        },
+        navigation:{
+            nextE1:".swiper-button-next",
+            prevE1:".swiper-button-prev",
+        },
+
+    })
+</script>
+</body>
+</html>

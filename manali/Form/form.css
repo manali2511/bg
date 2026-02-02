@@ -1,0 +1,50 @@
+body{
+    justify-content: center;
+    background-color: lightgray;
+    align-items: center;
+    display: flex;
+    height: 96vh;
+}
+.container{
+    width: 500px;
+    max-width: 700px;
+    padding: 15px;
+}
+.form_box{
+    background: beige;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1); 
+}
+.input_group label{
+    font-size: 16px;
+}
+.input_group input{
+    width:auto;
+    padding: 2px;
+    border-radius: 8px;
+    font-size: 16px;
+}
+.line{
+    font-style: italic;
+}
+.tc{
+    cursor: pointer;
+}
+.btn {
+    width: 100%;
+    background: rgb(190, 180, 167);
+    color: black;
+    border-radius: 8px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.btn:hover{
+    background: rgb(201, 204, 171);
+    opacity: 0.8;
+}
+.SignIn{
+    cursor: pointer;
+}

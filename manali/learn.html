@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vaishnavi Academy</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(120deg, #ff9a9e, #fad0c4, #a1c4fd, #c2e9fb);
+      background-size: 400% 400%;
+      animation: gradientShift 10s infinite ease-in-out;
+      color: #fff;
+    }
+
+    @keyframes gradientShift {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: rgba(0, 0, 0, 0.2);
+      padding: 15px 50px;
+      backdrop-filter: blur(10px);
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      font-size: 24px;
+      font-weight: bold;
+    }
+
+    .logo img {
+      width: 50px;
+      height: 50px;
+      margin-right: 10px;
+      border-radius: 50%;
+      border: 2px solid white;
+    }
+
+    nav ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      gap: 30px;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: #fff;
+      font-weight: 600;
+      transition: color 0.3s, transform 0.3s;
+    }
+
+    nav ul li a:hover {
+      color: #ffe066;
+      transform: scale(1.1);
+    }
+
+    .hero {
+      text-align: center;
+      padding: 100px 20px;
+    }
+
+    .hero h1 {
+      font-size: 50px;
+      margin-bottom: 10px;
+      animation: fadeInDown 1s ease;
+    }
+
+    .hero p {
+      font-size: 18px;
+      margin-bottom: 30px;
+      animation: fadeInUp 1.2s ease;
+    }
+
+    .btn {
+      background: #fff;
+      color: #ff5e62;
+      padding: 12px 25px;
+      border: none;
+      border-radius: 25px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #ffe066;
+      color: #333;
+      transform: scale(1.05);
+    }
+
+    @keyframes fadeInDown {
+      from { opacity: 0; transform: translateY(-30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .about {
+      background: rgba(255, 255, 255, 0.1);
+      padding: 60px 20px;
+      margin: 40px;
+      border-radius: 20px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+    }
+
+    .about h2 {
+      font-size: 36px;
+      margin-bottom: 20px;
+    }
+
+    .about p {
+      font-size: 18px;
+      line-height: 1.8;
+    }
+
+    .courses {
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    .courses h2 {
+      font-size: 36px;
+      margin-bottom: 40px;
+    }
+
+    .card-container {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 30px;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.15);
+      width: 250px;
+      border-radius: 20px;
+      padding: 20px;
+      color: #fff;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+    }
+
+    .card img {
+      width: 100%;
+      border-radius: 15px;
+      margin-bottom: 10px;
+    }
+
+    .register {
+      text-align: center;
+      background: rgba(0, 0, 0, 0.2);
+      margin: 50px;
+      padding: 40px;
+      border-radius: 20px;
+    }
+
+    .register h2 {
+      margin-bottom: 20px;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 15px;
+    }
+
+    input, select {
+      width: 80%;
+      max-width: 400px;
+      padding: 10px;
+      border: none;
+      border-radius: 10px;
+      outline: none;
+      font-size: 16px;
+    }
+
+    .table-section {
+      margin: 60px;
+      text-align: center;
+      background: rgba(255, 255, 255, 0.1);
+      padding: 30px;
+      border-radius: 20px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 20px;
+      color: #fff;
+    }
+
+    table th, table td {
+      border: 1px solid rgba(255, 255, 255, 0.4);
+      padding: 15px;
+    }
+
+    table th {
+      background: rgba(255, 255, 255, 0.2);
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: rgba(0, 0, 0, 0.3);
+      color: #fff;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">
+      <img src="logo.png" alt="Logo">
+      Vaishnavi Academy
+    </div>
+    <nav>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Courses</a></li>
+        <li><a href="#">Register</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Welcome to Vaishnavi Academy</h1>
+    <p>Learn new skills and boost your career with our expert-led online courses.</p>
+    <button class="btn">Explore Courses</button>
+  </section>
+
+  <section class="about">
+    <h2>About Us</h2>
+    <p>
+      Vaishnavi Academy is dedicated to helping learners achieve their goals through 
+      interactive and engaging online courses. From Python programming to Artificial 
+      Intelligence, our platform offers a wide range of subjects designed to build 
+      your technical and creative skills.
+    </p>
+  </section>
+
+  <section class="courses">
+    <h2>Our Popular Courses</h2>
+    <div class="card-container">
+      <div class="card">
+        <img src="python.jpg" alt="Python Course">
+        <h3>Python Programming</h3>
+        <p>Master Python from basics to advanced and build real-world projects.</p>
+      </div>
+      <div class="card">
+        <img src="ai.jpg" alt="AI Course">
+        <h3>Artificial Intelligence</h3>
+        <p>Learn AI concepts, models, and how to implement smart applications.</p>
+      </div>
+      <div class="card">
+        <img src="web.jpg" alt="Web Development">
+        <h3>Web Development</h3>
+        <p>Become a front-end and back-end developer using HTML, CSS, and JS.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="register">
+    <h2>Register Now</h2>
+    <form>
+      <input type="text" placeholder="Full Name" required>
+      <input type="email" placeholder="Email Address" required>
+      <input type="tel" placeholder="Phone Number" required>
+      <select required>
+        <option value="">Select a Course</option>
+        <option>Python Programming</option>
+        <option>Artificial Intelligence</option>
+        <option>Web Development</option>
+      </select>
+      <button class="btn" type="submit">Submit</button>
+    </form>
+  </section>
+
+  <section class="table-section">
+    <h2>Course Details</h2>
+    <table>
+      <tr>
+        <th>Course Name</th>
+        <th>Price</th>
+        <th>Syllabus Overview</th>
+      </tr>
+      <tr>
+        <td>Python Programming</td>
+        <td>₹4999</td>
+        <td>Basics, Loops, Functions, OOPs, Data Handling, Projects</td>
+      </tr>
+      <tr>
+        <td>Artificial Intelligence</td>
+        <td>₹6999</td>
+        <td>ML Algorithms, Neural Networks, NLP, Real-time AI Apps</td>
+      </tr>
+      <tr>
+        <td>Web Development</td>
+        <td>₹3999</td>
+        <td>HTML, CSS, JS, Bootstrap, Hosting, Responsive Design</td>
+      </tr>
+    </table>
+  </section>
+
+  <footer>
+    <p> © 2025 Vaishnavi Academy | All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>

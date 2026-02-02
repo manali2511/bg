@@ -1,0 +1,88 @@
+*{
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+header{
+    color: #f6f6f6;
+    padding: 60px 20px;
+    text-align: center;
+    background: linear-gradient(
+      rgba(31,42,54,0.55),
+      rgba(31,42,54,0.55)
+    ),
+    url(office.jpg) center/cover no-repeat;
+    padding: 3rem 1rem;
+}
+nav{
+    background: #333;
+    text-align: center;
+    padding: 15px;
+}
+nav a{
+    color: white;
+    margin: 15px;
+    font-weight: bold;
+}
+nav a:hover{
+    color: yellow;
+}
+section{
+    padding:30px;
+}
+.box{
+    background: #d1c7c7;
+    padding: 20px;
+    border-radius: 10px;
+    margin: 20px;
+    box-shadow: 0 4px 10px grey;
+}
+.box:hover{
+    background-color: #aeb7c0;
+    transform: translateY(5px);
+}
+.services{
+    display: flex;
+    gap: 20px;
+}
+.card{
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    width: 30%;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    text-align: center;
+}
+.card:hover{
+    color: #c42e2e;
+    transform: translateY(-5px);
+}
+.highlights{
+    margin-top: 15px;
+    padding-left: 20px;
+}
+.highlights li{
+    margin-bottom: 8px;
+}
+.box label{
+    margin: 10px 0 5px 0;
+}
+.box input, .box textarea{
+    width: auto;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.box button.btn:hover{
+    background: #6f7891;
+}
+.stats{
+    display: flex;
+    justify-content:space-around;
+    text-align: center;
+}
+footer{
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
